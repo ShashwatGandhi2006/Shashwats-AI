@@ -1,0 +1,86 @@
+# Python environments
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Node.js dependencies
+node_modules/
+dist/
+build/
+.vite/
+.npm/
+
+# Private application data
+/data/
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+
+# AI models and caches
+models/
+.ollama/
+.cache/
+huggingface/
+*.gguf
+*.safetensors
+*.onnx
+
+# Private documents and recordings
+uploads/
+documents/
+recordings/
+*.wav
+*.m4a
+*.mp3
+*.webm
+*.ogg
+*.flac
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+secrets.json
+
+# Backup files
+backup/
+backups/
+*_backup.py
+*_backup.jsx
+*_backup.css
+*_backup/
+*.bak
+*.zip
+
+# Logs and temporary files
+*.log
+*.tmp
+temp/
+tmp/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Additional backup and unnecessary files
+*_before_v*.py
+/New Text Document.txt
